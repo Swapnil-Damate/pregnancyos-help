@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PregnancyOS — Official Help Center &amp; Complete Feature Guide</title>
+  <meta name="description" content="Complete offline-friendly, zero-tracker help guide for PregnancyOS - Private Sanctuary by Pixelsynaptic Labs. Step-by-step instructions, multiples, partner sync v5, Family Circle, backup recovery, troubleshooting, and global support helplines." />
+  <meta name="theme-color" content="#FFF9F5" />
+  <style>
+    :root {
+      --bg: #FFF9F5;
+      --surface: #FFFFFF;
+      --soft: #F7EFEA;
+      --ink: #3D405B;
+      --muted: #605869;
+      --sage: #356D59;
+      --sage-soft: #E9F3EE;
+      --peach: #D98977;
+      --peach-soft: #FCEEEB;
+      --rose: #9E4F61;
+      --rose-soft: #FAEDF0;
+      --border: #EAE0DA;
+      --shadow: 0 2px 12px rgba(61, 64, 91, 0.05);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.62;
+    }
+    a { color: var(--sage); }
+    .hero {
+      background: linear-gradient(180deg, #FDF2EC 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 40px 20px 28px;
+    }
+    .container { max-width: 920px; margin: 0 auto; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--sage-soft);
+      color: var(--sage);
+      border: 1px solid #CCE2D8;
+    }
+    .badge.peach { background: var(--peach-soft); color: #8A4738; border-color: #F2CFC6; }
+    .badge.rose { background: var(--rose-soft); color: var(--rose); border-color: #EBCED5; }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(28px, 4vw, 38px);
+      line-height: 1.2;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+    .lead { font-size: 16.5px; color: var(--muted); max-width: 720px; margin: 0 0 18px; }
+    .lang-banner {
+      display: none;
+      margin: 0 0 14px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--peach-soft);
+      border: 1px solid #F2CFC6;
+      font-size: 13.5px;
+      color: #6B3328;
+    }
+    .search-box {
+      width: 100%;
+      max-width: 520px;
+      padding: 12px 16px;
+      font-size: 15px;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+    }
+    .search-box:focus { outline: 2px solid var(--sage); border-color: var(--sage); }
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+    nav.toc a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 7px 13px;
+      border-radius: 999px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    nav.toc a:hover, nav.toc a:focus {
+      background: var(--sage-soft);
+      border-color: var(--sage);
+      color: var(--sage);
+    }
+    main { padding: 24px 20px 64px; }
+    .zero-ad-strip {
+      background: var(--sage-soft);
+      border: 1px solid #CBE0D6;
+      border-radius: 16px;
+      padding: 16px 20px;
+      margin-bottom: 22px;
+      font-size: 14.5px;
+    }
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 26px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 18px;
+    }
+    section.card.rose { border-color: #EBD2D8; background: #FFFDFD; }
+    section.card.hidden { display: none; }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 23px;
+      margin: 0 0 8px;
+      color: var(--sage);
+    }
+    section.card.rose h2 { color: var(--rose); }
+    h3 { font-size: 15.5px; margin: 18px 0 6px; color: var(--ink); }
+    p { margin: 8px 0; color: var(--muted); }
+    ul, ol { margin: 8px 0 12px; padding-left: 22px; color: var(--muted); }
+    li { margin-bottom: 5px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .mini {
+      background: var(--soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+    }
+    .mini strong { display: block; color: var(--ink); margin-bottom: 4px; }
+    .callout {
+      border-left: 4px solid var(--sage);
+      background: var(--sage-soft);
+      padding: 12px 14px;
+      border-radius: 0 12px 12px 0;
+      margin: 12px 0;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .callout.warn {
+      border-left-color: var(--rose);
+      background: var(--rose-soft);
+      color: #5C2834;
+    }
+    .callout.tip {
+      border-left-color: var(--peach);
+      background: var(--peach-soft);
+      color: #5F3126;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 13.5px;
+    }
+    th, td {
+      text-align: left;
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { color: var(--ink); background: var(--soft); font-weight: 700; }
+    details {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin: 8px 0;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--ink);
+      font-size: 14px;
+    }
+    details p { margin: 8px 0 2px; font-size: 13.5px; }
+    .hotline-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .hotline {
+      background: var(--rose-soft);
+      border: 1px solid #EBCED5;
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+    }
+    .hotline strong { display: block; color: var(--rose); }
+    .back-top {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 12.5px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    code {
+      background: var(--soft);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 0.92em;
+      color: var(--ink);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      background: #FAF3EE;
+      padding: 28px 20px 48px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 10px; }
+    @media (max-width: 600px) {
+      section.card { padding: 18px 16px; }
+      th, td { padding: 7px 6px; font-size: 12.5px; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="hero">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge">Zero Trackers &amp; Zero Cookies</span>
+        <span class="badge peach">Light Sanctuary Only</span>
+        <span class="badge">Offline-First &amp; E2EE</span>
+        <span class="badge rose">PCPNDT Act 1994 Compliant</span>
+      </div>
+      <h1>PregnancyOS Help Center &amp; Feature Guide</h1>
+      <p class="lead">
+        Complete step-by-step documentation for <strong>PregnancyOS – Private Sanctuary</strong> by Pixelsynaptic Labs (<code>v1.4.0</code>).
+        Everything on this page works without login, scripts that track you, or personal data in URLs.
+      </p>
+      <div id="langBanner" class="lang-banner"></div>
+      <input id="searchInput" class="search-box" type="search" placeholder="Search guides (e.g., twins, recovery key, QR, chargeback, NICU, 14416)..." aria-label="Search Help Center" />
+      <nav class="toc" aria-label="Help Center sections">
+        <a href="#getting-started">Getting Started</a>
+        <a href="#multiples">Multiples (1–4)</a>
+        <a href="#emergency-handover">Emergency Handover</a>
+        <a href="#partner-sync">Partner Sync v5</a>
+        <a href="#family-circle">Family Circle</a>
+        <a href="#backup-recovery">Backup &amp; Recovery Key</a>
+        <a href="#meds">Medications</a>
+        <a href="#vaccines-growth">Vaccines &amp; Growth</a>
+        <a href="#newborn">Newborn &amp; NICU</a>
+        <a href="#healing-support">4th Trimester &amp; Loss</a>
+        <a href="#plans-billing">Plans &amp; Billing</a>
+        <a href="#data-privacy">Data, Privacy &amp; Delete</a>
+        <a href="#faq">Troubleshooting &amp; FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="zero-ad-strip">
+      <strong>Protected Zero-Ad Sanctuary Guarantee:</strong> PregnancyOS never shows ads or paywalls inside
+      <strong>Emergency Handover</strong>, <strong>Medical Vault (<code>FLAG_SECURE</code>)</strong>,
+      <strong>Tiny Fighter / NICU</strong>, <strong>Fourth Trimester Recovery</strong>, <strong>Healing / Loss Mode</strong>,
+      <strong>Onboarding</strong>, <strong>Medications</strong>, or <strong>Privacy &amp; Deletion</strong> screens.
+      Medical trackers and calculators are informational wellness logs only — not a medical device.
+    </div>
+
+    <section class="card" id="getting-started">
+      <h2>1. Getting Started &amp; Everyday Setup</h2>
+      <p>PregnancyOS is designed to feel calm, work offline immediately, and keep your health history encrypted on your phone.</p>
+      <ol>
+        <li><strong>Age Eligibility (18+):</strong> Fresh installs confirm that you are at least 18 years old and accept the Terms, Privacy Policy, and Data Deletion disclosure before continuing.</li>
+        <li><strong>Choose Your Role:</strong> Tap <em>I am expecting / mom</em> to create your encrypted local sanctuary, or tap <em>I am a partner / family member</em> to scan an invite QR.</li>
+        <li><strong>Enter Due Date or LMP:</strong> Add either your Estimated Due Date (EDD) or Last Menstrual Period (LMP) — PregnancyOS keeps both in sync and flags any &gt;7-day discrepancy calmly so ultrasound-adjusted dates stay respected.</li>
+        <li><strong>Complete Profile (Solo-Friendly):</strong> Your Name, Due Date / LMP, and Blood Group power your Emergency Card and Doctor Summary PDF. <strong>Partner's Name is optional</strong> — solo mothers can save smoothly.</li>
+        <li><strong>Optional App Lock:</strong> Protect your sanctuary with device biometric or PIN lock. Sensitive screens (Vault, Profile, Medications) enable Android <code>FLAG_SECURE</code> so screenshots and recent-app previews stay blacked out.</li>
+        <li><strong>Home Status Pills &amp; Quick Help:</strong> Top status pills surface backup health reminders, deterministic consistency checks (zero AI/LLM), and 1-tap Emergency Handover. Tap <strong>?</strong> anytime for instant offline Quick Help.</li>
+      </ol>
+      <div class="grid">
+        <div class="mini"><strong>Always Light Sanctuary</strong>Strictly designed with warm cream (<code>#FFF9F5</code>) and gentle sage/rose contrast. Dark Mode is intentionally removed.</div>
+        <div class="mini"><strong>Motion &amp; Accessibility</strong>Smooth animations honor Android's <em>Remove animations</em> setting and can be turned to reduced motion in settings. All interactive controls target ≥48×48dp touch size.</div>
+        <div class="mini"><strong>Offline-First Database</strong>All journals, vitals, meds, babies, and encrypted documents are stored inside your local encrypted SQLite database (SQLCipher/SQLite3MC).</div>
+        <div class="mini"><strong>Languages (Wave 1)</strong>Built for 28 languages across 3 waves. New languages unlock via Remote Config only after full screen extraction and native human safety review; until then, the picker stays locked to verified <strong>English</strong>.</div>
+      </div>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <section class="card" id="multiples">
+      <h2>2. Multiples Support (1–4 Babies) &amp; Arrival Gates</h2>
+      <p>Track a singleton, twins, triplets, or quadruplets from one unified source of truth across Home, Profile, Kick Counter, Arrival Wizard, Tiny Fighter, Newborn Care, and Archived History.</p>
+      <ul>
+        <li><strong>Neutral, PCPNDT-Compliant Labels:</strong> Slots always appear as neutral labels (<em>Baby A</em>, <em>Baby B</em>, <em>Baby C</em>, <em>Baby D</em>) — PregnancyOS never predicts, records, or displays fetal sex before birth (India PCPNDT Act 1994).</li>
+        <li><strong>&lt; 20 Weeks Delivery Gate:</strong> While gestational age is under 20 weeks, switching a baby slot to <em>Home</em> or <em>NICU</em> is blocked with a calm explanation so early timelines can't accidentally flip into newborn mode.</li>
+        <li><strong>Kick Counter for Multiples:</strong> Automatically defaults to <em>Any baby kicked</em> because distinguishing individual kicks isn't reliably possible; switching baby chips mid-session prompts before discarding. Includes an explicit non-medical-device disclaimer.</li>
+        <li><strong>Unified Multi-Baby Arrival Wizard (≥20 weeks):</strong> Tapping the arrival icon (or <em>Profile → Journey Options → Update Baby Arrival Details</em>) opens tabbed cards for all 2–4 babies in one flow — save <em>Baby A · Home (2900g)</em> and <em>Baby B · NICU (1850g)</em> independently.</li>
+        <li><strong>Mixed Multiples Mode:</strong> When one baby is <em>Home</em> and another is in <em>NICU</em>, the header reads e.g. <code>Twins Care · 1 Home · 1 NICU</code>. NICU logs stay <strong>100% ad-free forever</strong>.</li>
+        <li><strong>Restart Pregnancy Safeguard:</strong> Starting a new journey archives the previous journey with all individual birth weights and applies your new LMP/EDD everywhere cleanly while preserving maternal name, OB, allergies, and ICE contact.</li>
+      </ul>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <section class="card" id="emergency-handover">
+      <h2>3. Emergency Handover Card (Always Free &amp; Zero Ads)</h2>
+      <p>Built for urgent hospital triage, ER visits, ambulance crews, and unexpected clinic transfers — works completely offline in under one second.</p>
+      <ul>
+        <li>Shows blood group, allergies, OB/midwife contact, hospital preference, active medications, recent high-priority vitals, and emergency contact (ICE).</li>
+        <li>Generates a clean, branded <strong>OB / Emergency PDF</strong> with app icon and version — <strong>zero promotional text</strong> inside clinical PDFs.</li>
+        <li>Accessible in 1 tap from the Mom Home status pills, Profile, and the optional lock-screen sticky safety notification.</li>
+      </ul>
+      <div class="callout tip"><strong>Tip:</strong> Double-check your Blood Group, Known Allergies, and OB Phone in <em>Profile</em> before the third trimester so your Emergency Card stays triage-ready.</div>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <section class="card" id="partner-sync">
+      <h2>4. Partner Sync v5 (E2EE, Email-Hash Lock &amp; 60m Sync)</h2>
+      <p>Share selected pregnancy, newborn, or healing updates with <strong>1 dedicated Partner</strong> using end-to-end encryption (AES-256-GCM) and a single unified roster.</p>
+      <h3>How to Link Safely</h3>
+      <ol>
+        <li>On Mom's phone: open <em>Profile → Family Sync</em>, enter your partner's exact Google email address, and create the encrypted nest.</li>
+        <li>On Partner's phone: install PregnancyOS, choose <em>I am a partner / family member</em>, tap <strong>Sign In with Google</strong> using that <em>same</em> email, and scan Mom's v4 QR code.</li>
+        <li><strong>Salted SHA-256 Email-Hash Lock:</strong> When an invite includes an email address, PregnancyOS stores a salted SHA-256 hash inside the encrypted view (never plaintext in Firestore!). If someone scans the QR while signed into a different Google account, linking is blocked immediately with masked emails (e.g., <code>a***@gmail.com</code> vs <code>b***@gmail.com</code>).</li>
+        <li><strong>Live Seat Count:</strong> Once joined, <em>Family Circle</em> reflects <strong>1/1 Partner (Active)</strong> from the unified roster.</li>
+      </ol>
+      <h3>Shared Features &amp; Parity</h3>
+      <ul>
+        <li><strong>Baby / Mixed Multiples &amp; Grief Parity:</strong> Partner's dashboard mirrors Mom's exact <em>Home</em> / <em>NICU</em> / <em>Grief</em> state — never reverting delivered babies back to "Expecting".</li>
+        <li><strong>Baby Mode Shared List &amp; Doctor Qs:</strong> Mom can view and respond to shared checklist items and partner-added doctor questions directly from Baby Mode too.</li>
+        <li><strong>Virtual Hugs Timeline:</strong> 2-way caring notes show accurate offline/queued status (never fake "sent" while offline) and persist in both timelines.</li>
+        <li><strong>Revocation &amp; Unlink:</strong> If Mom revokes access or rotates keys, the partner device wipes mirrored data and inherited Sanctuary (keeping 18+ acceptance and any self-purchased plan) and routes cleanly to <em>Access Revoked</em>.</li>
+        <li><strong>Offline Outbox &amp; 60-Minute Background Sync:</strong> Edits queue automatically when offline and retry with exponential backoff; WorkManager pulls every ~60 minutes when connectivity permits.</li>
+      </ul>
+      <div class="callout warn"><strong>Samsung / Xiaomi / OnePlus Battery Tip:</strong> Aggressive OEM battery savers may pause 60-minute background sync. Open <em>Android Settings → Apps → PregnancyOS → Battery → Unrestricted</em> to keep partner updates timely.</div>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <section class="card" id="family-circle">
+      <h2>5. Family Circle (Up to 4 Caregivers &amp; Granular Sharing)</h2>
+      <p>Invite up to <strong>4 extra members</strong> (e.g., Grandma, Grandpa, Nanny, Doula) in addition to your 1 Partner — with independent per-person encryption keys and zero ads.</p>
+      <table>
+        <thead>
+          <tr><th>Rule</th><th>How PregnancyOS Enforces It</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Seat Cap</strong></td><td>Strictly <strong>1 Partner + 4 Family / Caregivers</strong>. A 5th extra invite is blocked with a clear seat-limit notice until an active seat is revoked.</td></tr>
+          <tr><td><strong>All Modules OFF by Default</strong></td><td>Mom explicitly opts in per member (Milestones, Growth, Feeding/Diaper/Sleep, Meds Schedule, Appointments, Hospital Bag, Name Shortlist, Symptoms, Expenses).</td></tr>
+          <tr><td><strong>True Physical Omission</strong></td><td>Unselected modules are <strong>never encrypted into that member's cloud document</strong> — they aren't merely hidden in the UI.</td></tr>
+          <tr><td><strong>Hard Privacy Lock</strong></td><td><strong>Vault</strong>, <strong>Healing Journal</strong>, and <strong>Remembrance Box</strong> can <em>never</em> be shared with non-partner Family or Caregiver seats.</td></tr>
+          <tr><td><strong>Independent Revoke</strong></td><td>Revoking Grandma deletes her specific role view and secret key without disturbing your Partner or Nanny.</td></tr>
+          <tr><td><strong>Missing Local Secret Recovery</strong></td><td>Tapping <em>Show QR</em> when a local key is missing opens a clear <em>Rotate &amp; Generate New QR</em> recovery dialog (never fails silently).</td></tr>
+        </tbody>
+      </table>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <section class="card" id="backup-recovery">
+      <h2>6. Cloud Backup &amp; Personal Recovery Passphrase (v2)</h2>
+      <p>PregnancyOS uses <strong>zero-knowledge encryption</strong> powered by <strong>PBKDF2-HMAC-SHA256 (210,000 iterations)</strong> + <strong>AES-256-GCM</strong>. Pixelsynaptic Labs never sees your passphrase or derived key.</p>
+      <div class="callout warn">
+        <strong>Two Different Codes — Don't Mix Them Up!</strong><br />
+        • <strong>Personal Recovery Passphrase (v2):</strong> Restores <em>your</em> encrypted backup on a new phone (min 12 characters or 4 words).<br />
+        • <strong>Partner Pairing Code / v4 QR:</strong> Shares selected updates with your partner. It cannot reset a forgotten backup passphrase.
+      </div>
+      <h3>Step-by-Step Safe Setup</h3>
+      <ol>
+        <li>Open <em>Home → Backup Health pill</em> or <em>Restore Backup → Set Up Recovery Passphrase &amp; Print Key PDF</em>.</li>
+        <li>Choose a strong passphrase (≥12 characters or 4 unrelated words) — kept strictly on-device.</li>
+        <li>Save or print your <strong>Recovery Key Sheet PDF</strong>. It prints only the <em>non-secret</em> fingerprint and a blank write-in box — never your plaintext passphrase!</li>
+        <li>Keep the printed sheet safe offline. <strong>Forgotten passphrases cannot be recovered or reset by support.</strong></li>
+        <li>Wrong-passphrase restore attempts trigger a 30-second cooldown after 5 consecutive failures to slow brute-force guesses.</li>
+      </ol>
+      <h3>Backup Health Pill States</h3>
+      <ul>
+        <li><strong>Set Recovery Passphrase:</strong> No v2 passphrase configured yet.</li>
+        <li><strong>Save Recovery Key PDF:</strong> Passphrase is set, printable sheet not yet marked saved.</li>
+        <li><strong>Backup due (14d+):</strong> Last backup is older than 14 days (or not run yet).</li>
+        <li><strong>Healthy:</strong> Passphrase configured, Key PDF saved, recent backup completed.</li>
+      </ul>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <section class="card" id="meds">
+      <h2>7. Medications, Supplements &amp; Taken History</h2>
+      <p>Track prenatal vitamins, iron, prescriptions, and postpartum meds with calm reminders and audit history.</p>
+      <ul>
+        <li>Log <strong>Taken</strong>, <strong>Skipped</strong>, or <strong>Snoozed</strong> — each entry stores day, date, and exact timestamp.</li>
+        <li>Filter history by status (<em>All / Taken / Skipped / Snoozed</em>), timeframe (<em>7d / 30d / 90d</em>), or individual medication, with 1-tap Undo (optional pill-count restore).</li>
+        <li>On-device Consistency Engine checks for duplicate active medications overlapping the same schedule window (e.g., <code>Iron</code> vs <code>iron</code>) and shows a gentle non-diagnostic alert.</li>
+        <li><strong>Medications screen is always zero ads.</strong></li>
+      </ul>
+      <div class="callout warn"><strong>Safety Note:</strong> Never double up a missed medication dose without confirming with your doctor or pharmacist.</div>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <section class="card" id="vaccines-growth">
+      <h2>8. Vaccines &amp; WHO Growth Tracking</h2>
+      <ul>
+        <li><strong>Pre-Delivery Gate:</strong> Before arrival, vaccine records clearly remain scheduled/gated for after birth so expected dates aren't mistakenly marked "given".</li>
+        <li><strong>Per-Baby Isolation:</strong> Growth percentiles, weights, lengths, blood group, and custom vaccines isolate cleanly per baby (Baby A–D).</li>
+        <li><strong>Sanity Checks:</strong> Consistency Engine gently flags vaccine dates logged prior to a baby's birth date or birth weights outside 300g–6500g (helps catch grams vs kilograms typos).</li>
+        <li><strong>Immunization Card PDF:</strong> Exports with app icon and version badge.</li>
+      </ul>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <section class="card" id="newborn">
+      <h2>9. Newborn Care, Tiny Fighter (NICU) &amp; Night Shift Handoff</h2>
+      <ul>
+        <li><strong>Arrival-Gated Newborn Care:</strong> While expecting, the tile displays an <em>After birth</em> badge and opens a calm preview card. Once delivered, unlock Feeding, Diaper, and Sleep tracking with chronological day-grouped logs and category filter chips.</li>
+        <li><strong>Tiny Fighter / NICU (Zero Ads Forever):</strong> Independent per-baby pumping, kangaroo care, weight/length logs, blood group dropdown, and private milestones/memories — completely ad-free forever.</li>
+        <li><strong>Night Shift Handoff:</strong> Share a calm feeding/diaper/medication handoff summary with your partner so neither parent misses a turn at 3 AM.</li>
+      </ul>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <section class="card rose" id="healing-support">
+      <h2>10. Fourth Trimester Recovery &amp; Healing / Loss Support</h2>
+      <p><strong>Strictly zero ads, zero review prompts, zero celebrations, and zero medical-diagnosis claims.</strong></p>
+      <div class="grid">
+        <div class="mini"><strong>Fourth Trimester Recovery v2</strong>C-Section &amp; perineal care checklists, bleeding/rest tags, feeding-to-hydration nudge, OB-cleared pelvic floor notes, <em>When to Call Your Doctor</em> red flags, EPDS-lite check-in (zero GA4 answers!), and branded <strong>6-Week OB Checkup PDF</strong> (no promo line).</div>
+        <div class="mini"><strong>Healing / Loss Mode v2</strong>Hides gestational week counts across Mom, Partner, and Home Widget (<code>hide_gest_dates</code>), removes baby/TTC clutter, offers 1-tap silencing of future baby/vaccine alerts, encrypted private <strong>Remembrance Box</strong> (never shared with Family Circle), and opt-in gentle return check-in.</div>
+      </div>
+      <h3>Free, Confidential Support Helplines</h3>
+      <div class="hotline-grid">
+        <div class="hotline"><strong>India — Tele-MANAS</strong>Call <code>14416</code> or <code>1-800-891-4416</code> (24/7, free, multilingual)</div>
+        <div class="hotline"><strong>India — iCall (TISS)</strong>Call <code>9152987821</code> (Mon–Sat, psychosocial support)</div>
+        <div class="hotline"><strong>US &amp; Canada — Suicide &amp; Crisis Lifeline</strong>Call or text <code>988</code> (24/7, free, confidential)</div>
+        <div class="hotline"><strong>Postpartum Support Intl (PSI)</strong>Call/text <code>1-800-944-4773</code> (perinatal mental health)</div>
+        <div class="hotline"><strong>United Kingdom — Samaritans</strong>Call <code>116 123</code> (24/7 free helpline)</div>
+        <div class="hotline"><strong>Global Directory</strong><a href="https://findahelpline.com/" rel="noopener noreferrer">findahelpline.com</a> (free local lines worldwide)</div>
+      </div>
+      <div class="callout warn"><strong>If you feel unsafe right now or have heavy bleeding, severe headache, vision changes, chest pain, or fever:</strong> contact emergency services or your maternity hospital immediately.</div>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <section class="card" id="plans-billing">
+      <h2>11. Plans, Ad-Free Pass &amp; Google Play Billing</h2>
+      <ul>
+        <li><strong>Manage Anytime:</strong> Open <em>Profile → Subscription &amp; Plans</em> to view your active plan (including Founding badge if eligible), compare plans, restore purchases, or jump straight to Google Play Subscriptions.</li>
+        <li><strong>Single Active Plan Hygiene:</strong> Lifetime Sanctuary / Family Circle / Annual Subscription entitlements reconcile directly against Google Play Billing 8.0 on launch &amp; resume so cancellations, refunds, or chargebacks update accurately.</li>
+        <li><strong>Optional 6-Hour Ad-Free Pass:</strong> Free users may optionally watch a single rewarded ad in non-protected utility screens to unlock 6 hours of ad-free utility browsing (subject to daily cap and Remote Config). Protected sanctuaries remain zero-ad permanently for everyone.</li>
+        <li><strong>PDF Ad Boundary:</strong> Free exports of Birth Plan / Keepsake may use an optional rewarded unlock dialog strictly <em>outside</em> the PDF file — generated PDFs never embed banner ads. Clinical PDFs (Handover, Doctor Summary, Data Portability, 6-Week OB Checkup) never carry promotional footers.</li>
+      </ul>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <section class="card" id="data-privacy">
+      <h2>12. Data Portability, Zero-PII Analytics &amp; Account Deletion</h2>
+      <ul>
+        <li><strong>Zero-PII Telemetry Toggle:</strong> Open <em>Profile → Privacy, Consent &amp; Diagnostics</em> to turn off Firebase Analytics &amp; Performance anytime. Even when ON, all <strong>23 PHI/PII keys</strong> (name, email, phone, LMP, EDD, weight, BP, med name, notes, fetal sex, OCR text, passphrase, recovery key, etc.) are hard-blocked before leaving the device. Google Signals and Ads Personalization remain OFF.</li>
+        <li><strong>On-Device Vault OCR Sanitizer:</strong> Report OCR runs locally via ML Kit and strips fetal-sex terminology before saving or displaying (PCPNDT Act 1994).</li>
+        <li><strong>Export My Data (JSON + PDF):</strong> Download a key-free, human-readable export of your records anytime (India DPDP Act 2023 Sec 11 · GDPR Art. 20).</li>
+        <li><strong>1-Tap Permanent Deletion:</strong> Permanently removes your encrypted local database, vault files, secure keys, and linked cloud nest data right inside the app.</li>
+      </ul>
+      <div class="callout">
+        <strong>Legal Documents:</strong>
+        <a href="https://swapnil-damate.github.io/pregnancyos-legal/privacy-policy.html" rel="noopener noreferrer">Privacy Policy</a> ·
+        <a href="https://swapnil-damate.github.io/pregnancyos-legal/terms.html" rel="noopener noreferrer">Terms of Service (18+)</a> ·
+        <a href="https://swapnil-damate.github.io/pregnancyos-legal/data-deletion.html" rel="noopener noreferrer">Data Deletion Instructions</a>
+      </div>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+
+    <section class="card" id="faq">
+      <h2>13. Troubleshooting &amp; Frequently Asked Questions</h2>
+      <details>
+        <summary>Why did Partner / Family QR say "email doesn't match"?</summary>
+        <p>Your invite was locked to a specific email using a salted SHA-256 hash. Sign out inside the Link Nest screen, choose the exact invited Google account, and scan again — or ask Mom to re-invite your current email.</p>
+      </details>
+      <details>
+        <summary>Why does the Backup pill say "Set Recovery Passphrase" or "Save Recovery Key PDF"?</summary>
+        <p>You can still use local tracking offline without a cloud backup. If you enable cloud backup, set a 12+ character passphrase and save/print the Recovery Key Sheet PDF so you can restore on a new phone later.</p>
+      </details>
+      <details>
+        <summary>I forgot my Recovery Passphrase — can Pixelsynaptic Labs reset it?</summary>
+        <p>No. Because backups are zero-knowledge encrypted on your device, nobody (not even our servers) can decrypt or reset a forgotten passphrase. Keep your printed Recovery Key Sheet in a safe folder.</p>
+      </details>
+      <details>
+        <summary>Why does the screenshot come out black on Vault, Profile, or Medications?</summary>
+        <p>That's intentional privacy protection (<code>FLAG_SECURE</code>) stopping accidental screenshots and background-switcher thumbnails of private medical records.</p>
+      </details>
+      <details>
+        <summary>Why did Partner Sync pause overnight on my Samsung / Xiaomi phone?</summary>
+        <p>Vendor battery savers restrict periodic WorkManager jobs. Set PregnancyOS Battery usage to <em>Unrestricted</em> in Android Settings, or simply pull down / reopen the app to sync immediately.</p>
+      </details>
+      <details>
+        <summary>Why is only English shown in App Language right now?</summary>
+        <p>Additional Wave 1–3 languages roll out via Remote Config only after full screen-by-screen localization and native human safety review (especially medical negation lines) pass our 7-gate QA check.</p>
+      </details>
+      <details>
+        <summary>I bought a plan on Google Play, or cancelled it — how do I refresh?</summary>
+        <p>Open <em>Profile → Subscription &amp; Plans</em> and tap <strong>Restore Purchases</strong> while online. Ensure you are signed into the same Google Play account used at checkout.</p>
+      </details>
+      <details>
+        <summary>How do I replay the App Tour?</summary>
+        <p>Tap <strong>?</strong> Help from Home or Profile to open Quick Help, then tap <strong>Replay App Tour</strong>.</p>
+      </details>
+      <a class="back-top" href="#top">↑ Back to top</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://swapnil-damate.github.io/pregnancyos-legal/">Legal Portal</a>
+        <a href="https://swapnil-damate.github.io/pregnancyos-legal/privacy-policy.html">Privacy Policy</a>
+        <a href="https://swapnil-damate.github.io/pregnancyos-legal/terms.html">Terms of Service (18+)</a>
+        <a href="https://swapnil-damate.github.io/pregnancyos-legal/data-deletion.html">Data Deletion</a>
+      </div>
+      <p>
+        Informational wellness &amp; organization tool only — not a medical device, diagnosis, or emergency service.
+        Always consult your obstetrician, midwife, pediatrician, or emergency care team for clinical decisions.
+      </p>
+      <p>Zero trackers, zero analytics cookies, zero third-party embeds on this Help Center. © 2027 Pixelsynaptic Labs.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var lang = (params.get('lang') || 'en').toLowerCase().replace(/[^a-z-]/g, '').slice(0, 8);
+      if (lang && lang !== 'en') {
+        var b = document.getElementById('langBanner');
+        if (b) {
+          b.style.display = 'block';
+          b.textContent = 'Showing English guide while "' + lang + '" completes native safety review. All clinical helpline numbers stay unchanged.';
+        }
+      }
+      var input = document.getElementById('searchInput');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('section.card'));
+      if (input) {
+        input.addEventListener('input', function () {
+          var q = input.value.trim().toLowerCase();
+          cards.forEach(function (card) {
+            if (!q) { card.classList.remove('hidden'); return; }
+            var match = card.textContent.toLowerCase().indexOf(q) !== -1;
+            card.classList.toggle('hidden', !match);
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
